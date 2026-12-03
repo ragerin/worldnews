@@ -3,48 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-02T01:18:24.752020+00:00"
+    "timestamp": "2026-12-03T06:19:22.090096+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-02T01:18:25.533315+00:00"
-  },
-  {
-    "name": "France 24 English",
-    "url": "https://www.france24.com/en/rss",
-    "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-02T01:18:25.644906+00:00"
+    "timestamp": "2026-12-03T06:19:22.320624+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-02T01:18:34.909010+00:00"
+    "timestamp": "2026-12-03T06:19:29.087318+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-02T01:18:35.010563+00:00"
+    "timestamp": "2026-12-03T06:19:29.188108+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-02T01:18:37.375192+00:00"
+    "timestamp": "2026-12-03T06:19:33.522647+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-02T01:18:38.137427+00:00"
+    "timestamp": "2026-12-03T06:19:33.861188+00:00"
+  },
+  {
+    "name": "MarketWatch",
+    "url": "http://feeds.marketwatch.com/marketwatch/topstories/",
+    "error": "Could not resolve a valid feed URL after fallbacks",
+    "timestamp": "2026-12-03T06:19:35.603512+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-02T01:18:39.489320+00:00"
+    "timestamp": "2026-12-03T06:19:36.983661+00:00"
   }
 ]
