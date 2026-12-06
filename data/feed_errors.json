@@ -3,48 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-05T15:15:01.797775+00:00"
+    "timestamp": "2026-12-06T15:17:22.805879+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-05T15:15:02.207274+00:00"
+    "timestamp": "2026-12-06T15:17:23.188394+00:00"
   },
   {
     "name": "France 24 English",
     "url": "https://www.france24.com/en/rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-05T15:15:02.332793+00:00"
+    "timestamp": "2026-12-06T15:17:23.284088+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-05T15:15:09.969944+00:00"
+    "timestamp": "2026-12-06T15:17:29.741413+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-05T15:15:10.061134+00:00"
+    "timestamp": "2026-12-06T15:17:30.053319+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-05T15:15:11.861229+00:00"
+    "timestamp": "2026-12-06T15:17:31.928834+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-05T15:15:12.046918+00:00"
+    "timestamp": "2026-12-06T15:17:32.104173+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-05T15:15:14.697231+00:00"
+    "timestamp": "2026-12-06T15:17:34.444400+00:00"
   }
 ]
