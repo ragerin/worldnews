@@ -3,48 +3,66 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-07T18:32:31.669927+00:00"
+    "timestamp": "2026-12-08T17:42:15.873877+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-07T18:32:32.324246+00:00"
+    "timestamp": "2026-12-08T17:42:16.711898+00:00"
   },
   {
     "name": "France 24 English",
     "url": "https://www.france24.com/en/rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-07T18:32:32.528075+00:00"
+    "timestamp": "2026-12-08T17:42:16.911589+00:00"
+  },
+  {
+    "name": "Politico Europe",
+    "url": "https://www.politico.eu/feed/",
+    "error": "prefix 'content' not found in prefix map",
+    "timestamp": "2026-12-08T17:42:19.562557+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-07T18:32:42.045579+00:00"
+    "timestamp": "2026-12-08T17:42:26.390422+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-07T18:32:42.174583+00:00"
+    "timestamp": "2026-12-08T17:42:26.523661+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-07T18:32:44.840413+00:00"
+    "timestamp": "2026-12-08T17:42:29.135212+00:00"
+  },
+  {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "error": "prefix 'content' not found in prefix map",
+    "timestamp": "2026-12-08T17:42:29.510132+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-07T18:32:45.632581+00:00"
+    "timestamp": "2026-12-08T17:42:29.916787+00:00"
+  },
+  {
+    "name": "MarketWatch",
+    "url": "http://feeds.marketwatch.com/marketwatch/topstories/",
+    "error": "Could not resolve a valid feed URL after fallbacks",
+    "timestamp": "2026-12-08T17:42:32.068250+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-07T18:32:48.426331+00:00"
+    "timestamp": "2026-12-08T17:42:35.440311+00:00"
   }
 ]
