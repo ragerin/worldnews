@@ -3,42 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-16T16:43:42.951439+00:00"
+    "timestamp": "2026-12-17T12:25:50.940372+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-16T16:43:45.124641+00:00"
+    "timestamp": "2026-12-17T12:25:52.382065+00:00"
+  },
+  {
+    "name": "France 24 English",
+    "url": "https://www.france24.com/en/rss",
+    "error": "prefix 'content' not found in prefix map",
+    "timestamp": "2026-12-17T12:25:52.501921+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-16T16:43:55.014625+00:00"
+    "timestamp": "2026-12-17T12:26:00.138688+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-16T16:43:55.113950+00:00"
+    "timestamp": "2026-12-17T12:26:00.532106+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-16T16:43:58.506100+00:00"
+    "timestamp": "2026-12-17T12:26:03.014606+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-16T16:43:59.062870+00:00"
+    "timestamp": "2026-12-17T12:26:03.791360+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-16T16:44:02.163316+00:00"
+    "timestamp": "2026-12-17T12:26:06.172606+00:00"
   }
 ]
