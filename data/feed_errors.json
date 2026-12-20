@@ -3,42 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-19T11:31:17.955018+00:00"
+    "timestamp": "2026-12-20T11:40:42.664402+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-19T11:31:19.049095+00:00"
+    "timestamp": "2026-12-20T11:40:43.549651+00:00"
+  },
+  {
+    "name": "France 24 English",
+    "url": "https://www.france24.com/en/rss",
+    "error": "prefix 'content' not found in prefix map",
+    "timestamp": "2026-12-20T11:40:43.668116+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-19T11:31:27.901391+00:00"
+    "timestamp": "2026-12-20T11:40:52.438990+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-19T11:31:28.049557+00:00"
+    "timestamp": "2026-12-20T11:40:52.568841+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-19T11:31:30.321328+00:00"
+    "timestamp": "2026-12-20T11:40:55.075173+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-19T11:31:30.864493+00:00"
+    "timestamp": "2026-12-20T11:40:55.503471+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-19T11:31:33.647931+00:00"
+    "timestamp": "2026-12-20T11:40:58.784318+00:00"
   }
 ]
