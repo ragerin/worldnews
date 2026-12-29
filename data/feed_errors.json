@@ -3,54 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-28T15:39:27.812610+00:00"
+    "timestamp": "2026-12-29T14:36:06.424216+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-28T15:39:28.308859+00:00"
-  },
-  {
-    "name": "France 24 English",
-    "url": "https://www.france24.com/en/rss",
-    "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-28T15:39:28.518859+00:00"
+    "timestamp": "2026-12-29T14:36:07.352828+00:00"
   },
   {
     "name": "Politico Europe",
     "url": "https://www.politico.eu/feed/",
     "error": "Failed to fetch https://www.politico.eu/feed/",
-    "timestamp": "2026-12-28T15:39:29.853473+00:00"
+    "timestamp": "2026-12-29T14:36:09.929361+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-28T15:39:37.911688+00:00"
+    "timestamp": "2026-12-29T14:36:17.705643+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-28T15:39:38.008693+00:00"
+    "timestamp": "2026-12-29T14:36:17.897323+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-28T15:39:40.419303+00:00"
+    "timestamp": "2026-12-29T14:36:20.266121+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-28T15:39:40.992995+00:00"
+    "timestamp": "2026-12-29T14:36:20.958192+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-28T15:39:42.861666+00:00"
+    "timestamp": "2026-12-29T14:36:24.202107+00:00"
   }
 ]
