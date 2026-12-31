@@ -3,48 +3,48 @@
     "name": "Reuters World",
     "url": "https://feeds.reuters.com/reuters/worldNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-30T13:42:41.331928+00:00"
+    "timestamp": "2026-12-31T13:55:57.272302+00:00"
   },
   {
     "name": "Deutsche Welle (DW)",
     "url": "https://rss.dw.com/rdf/rss-en-world",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-30T13:42:41.917194+00:00"
+    "timestamp": "2026-12-31T13:55:58.066452+00:00"
   },
   {
     "name": "Politico Europe",
     "url": "https://www.politico.eu/feed/",
     "error": "Failed to fetch https://www.politico.eu/feed/",
-    "timestamp": "2026-12-30T13:42:44.231733+00:00"
+    "timestamp": "2026-12-31T13:56:01.168575+00:00"
   },
   {
     "name": "Kyodo News English",
     "url": "https://english.kyodonews.net/rss/all.xml",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-30T13:42:51.954006+00:00"
+    "timestamp": "2026-12-31T13:56:07.359138+00:00"
   },
   {
     "name": "The Hindu",
     "url": "https://www.thehindu.com/feeder/default.rss",
     "error": "prefix 'content' not found in prefix map",
-    "timestamp": "2026-12-30T13:42:52.086602+00:00"
+    "timestamp": "2026-12-31T13:56:07.501739+00:00"
   },
   {
     "name": "The Verge",
     "url": "https://www.theverge.com/rss/index.xml",
     "error": "prefix 'a' not found in prefix map",
-    "timestamp": "2026-12-30T13:42:54.497168+00:00"
+    "timestamp": "2026-12-31T13:56:09.622161+00:00"
   },
   {
     "name": "Reuters Business",
     "url": "https://feeds.reuters.com/reuters/businessNews",
     "error": "Could not resolve a valid feed URL after fallbacks",
-    "timestamp": "2026-12-30T13:42:55.061818+00:00"
+    "timestamp": "2026-12-31T13:56:10.310366+00:00"
   },
   {
     "name": "Nature News",
     "url": "https://feeds.nature.com/nature/rss/current",
     "error": "prefix 'rss' not found in prefix map",
-    "timestamp": "2026-12-30T13:42:57.375444+00:00"
+    "timestamp": "2026-12-31T13:56:13.355524+00:00"
   }
 ]
